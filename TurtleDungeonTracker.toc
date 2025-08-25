@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: Turtle Dungeon Tracker
+## Notes: Tracks mob kills and XP gained while inside dungeons. Turtle WoW friendly.
+## Author: Gewd @ Ambershire
+## Version: 1.0.0
+TurtleDungeonTracker.lua
